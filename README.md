@@ -480,3 +480,13 @@ We thank our contributors, research partners, and the open-source community. Spe
 Star us on GitHub ⭐ to support cognitive computing research!
 
 https://api.star-history.com/svg?repos=quenne-ai/quenne-os&type=Date
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `1. EXECUTIVE SUMMARY`
+2. `2. TECHNICAL SPECIFICATIONS`
+3. `3. TECHNICAL IMPLEMENTATION`
+4. `4. WHITEPAPER`
+5. `5. COMPLETE PROJECT PACKAGE`
